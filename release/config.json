@@ -1,0 +1,14 @@
+{
+  "repository": "siarheisinelnikau/folder-icons",
+  "product": "FolderIcons",
+  "kind": "desktop",
+  "assets": [
+    {
+      "name": "FolderIcons-v{version}.exe"
+    }
+  ],
+  "notices": true,
+  "checksum_aliases": [
+    "FolderIcons-v{version}.exe.sha256"
+  ]
+}
